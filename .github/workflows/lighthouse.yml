@@ -32,7 +32,7 @@ jobs:
         with:
           node-version: 22
       - name: Lighthouse CI
-        uses: treosh/lighthouse-ci-action@v12
+        uses: treosh/lighthouse-ci-action@v13
         with:
           configPath: .lighthouserc.json
           urls: |
